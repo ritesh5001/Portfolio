@@ -4,7 +4,7 @@ description: "Google's Pixel Drops keep adding on-device AI. What's reported for
 date: 2026-11-03T16:05:00+05:30
 keyword: "pixel drop november 2026"
 tags: ["Android", "AI", "Mobile"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/pixel-drop-november-2026.jpg"
 imageAlt: "Phone feature updates representing Google Pixel Drops"
 sources:

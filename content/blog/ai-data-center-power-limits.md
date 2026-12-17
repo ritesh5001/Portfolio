@@ -4,7 +4,7 @@ description: "Grid capacity, not GPUs, is becoming AI's biggest bottleneck, with
 date: 2026-11-06T12:12:00+05:30
 keyword: "ai data center power"
 tags: ["Data Centres", "AI", "Energy"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-data-center-power-limits.jpg"
 imageAlt: "Power grid towers at night representing AI data centre power limits"
 sources:
@@ -41,4 +41,4 @@ Figures vary between sources, so treat the numbers as indicative of scale rather
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we build AI features that use the smallest effective model and the least context needed. That's good for your bill, and better for the grid.
 
-[Plan an efficient AI feature](/services/mern-nextjs-development).
+[Plan an efficient AI feature](/services/custom-web-app-development).

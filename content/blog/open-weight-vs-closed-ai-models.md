@@ -4,7 +4,7 @@ description: "Open-weight models like Mistral Large 4 and Chinese labs' releases
 date: 2026-10-17T13:56:00+05:30
 keyword: "open weight vs closed ai models"
 tags: ["AI", "Open-Weight Models", "AI Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/open-weight-vs-closed-ai-models.jpg"
 imageAlt: "Open and closed vaults representing open-weight versus closed AI models"
 sources:
@@ -47,4 +47,4 @@ Wiring one provider's SDK directly into every part of your app. Put model calls 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we build AI chatbots, document assistants and AI-powered search that can switch between closed APIs and open-weight models without a rewrite. Clients start fast and keep their options open.
 
-[Talk to me about your AI project](/services/mern-nextjs-development).
+[Talk to me about your AI project](/services/custom-web-app-development).

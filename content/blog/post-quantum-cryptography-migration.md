@@ -4,7 +4,7 @@ description: "NIST's post-quantum standards are final and browsers already use h
 date: 2026-11-02T22:20:00+05:30
 keyword: "post quantum cryptography"
 tags: ["Security", "Web Development", "Cryptography"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/post-quantum-cryptography-migration.jpg"
 imageAlt: "Keyhole in a cube representing post-quantum cryptography"
 sources:

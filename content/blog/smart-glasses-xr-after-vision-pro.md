@@ -4,7 +4,7 @@ description: "After the Vision Pro, momentum has shifted to light smart glasses 
 date: 2026-11-10T07:36:00+05:30
 keyword: "smart glasses xr"
 tags: ["XR", "Wearables", "AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/smart-glasses-xr-after-vision-pro.jpg"
 imageAlt: "Mixed reality smart glasses representing XR after the Vision Pro"
 sources:

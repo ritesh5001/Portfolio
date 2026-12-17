@@ -4,7 +4,7 @@ description: "GPT-6 Astra launched in September 2026; reports say a 6.1 version 
 date: 2026-10-15T21:56:00+05:30
 keyword: "gpt-6 astra"
 tags: ["AI", "OpenAI", "AI Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/gpt-6-astra-and-the-missing-6-1.jpg"
 imageAlt: "Neural network circuits representing OpenAI's GPT-6 Astra model"
 sources:

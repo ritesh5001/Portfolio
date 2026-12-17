@@ -4,7 +4,7 @@ description: "AI PCs with NPUs promise on-device AI. What an NPU does, Microsoft
 date: 2026-10-22T08:19:00+05:30
 keyword: "ai pc npu laptop"
 tags: ["AI", "Hardware", "Productivity"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-pcs-npu-laptops.jpg"
 imageAlt: "Laptop with a glowing AI brain representing AI PCs with NPUs"
 sources:
@@ -41,4 +41,4 @@ For web development, RAM and a fast SSD still matter more than the NPU. I'd prio
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and web development company in Lucknow, we decide per feature whether AI runs in the cloud, in the browser or on the device, based on cost, privacy and speed.
 
-[Talk to me about your AI feature](/services/mern-nextjs-development).
+[Talk to me about your AI feature](/services/custom-web-app-development).

@@ -4,7 +4,7 @@ description: "Anthropic launched Claude for Google Workspace in public beta. Wha
 date: 2026-10-15T15:03:00+05:30
 keyword: "claude google docs"
 tags: ["AI", "Productivity", "Claude"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/claude-in-google-docs-sheets-slides.jpg"
 imageAlt: "Document, chart and slide cards with an AI sparkle representing Claude in Google Workspace"
 sources:

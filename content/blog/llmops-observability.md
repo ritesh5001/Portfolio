@@ -4,7 +4,7 @@ description: "Once an AI feature ships, you need to see what it answers, what it
 date: 2026-11-02T11:57:00+05:30
 keyword: "llmops observability"
 tags: ["AI", "DevOps", "Monitoring"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/llmops-observability.jpg"
 imageAlt: "Monitoring dashboards representing LLMOps observability"
 sources:
@@ -48,4 +48,4 @@ Treat prompts and context like code: version them, test them against the evaluat
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, AI features ship with tracing, cost tracking and an evaluation set from day one, so clients can see what their AI is doing and how much it costs.
 
-[Build an AI feature with proper monitoring](/services/mern-nextjs-development).
+[Build an AI feature with proper monitoring](/services/custom-web-app-development).

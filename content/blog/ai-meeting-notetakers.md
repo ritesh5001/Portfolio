@@ -4,7 +4,7 @@ description: "AI notetakers record, transcribe and summarise meetings automatica
 date: 2026-10-31T08:38:00+05:30
 keyword: "ai meeting notetaker"
 tags: ["AI", "Productivity", "Privacy"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-meeting-notetakers.jpg"
 imageAlt: "Voice wave turning into handwritten notes representing AI meeting notetakers"
 sources:

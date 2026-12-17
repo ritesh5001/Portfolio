@@ -4,7 +4,7 @@ description: "Microsoft Ignite runs Nov 17–20, 2026 at Moscone Center, San Fra
 date: 2026-11-12T09:23:00+05:30
 keyword: "microsoft ignite 2026"
 tags: ["AI", "Microsoft", "Tech Events"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/microsoft-ignite-2026-preview.jpg"
 imageAlt: "Enterprise cloud and AI conference representing Microsoft Ignite 2026"
 sources:
@@ -37,4 +37,4 @@ Big-event announcements often target large enterprises. The useful questions for
 
 Off-the-shelf Copilot covers documents and email. When you need AI connected to your own website, orders or customer data, that's custom work. At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we build those integrations.
 
-[Talk to me about AI integration](/services/mern-nextjs-development).
+[Talk to me about AI integration](/services/custom-web-app-development).

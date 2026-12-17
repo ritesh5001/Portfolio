@@ -4,7 +4,7 @@ description: "TSMC's 2nm (N2) chips are ramping in 2026, with Apple reportedly t
 date: 2026-11-11T18:04:00+05:30
 keyword: "2nm chips"
 tags: ["Semiconductors", "Apple", "Hardware"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/2nm-chips-explained.jpg"
 imageAlt: "Red chip close-up representing 2nm chip technology"
 sources:

@@ -4,7 +4,7 @@ description: "Multi-agent systems split work between specialised AI agents. When
 date: 2026-11-07T16:28:00+05:30
 keyword: "multi agent ai system"
 tags: ["AI Agents", "AI Development", "Automation"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/multi-agent-systems-enterprise.jpg"
 imageAlt: "Drone swarm around a tower representing multi-agent AI systems"
 sources:
@@ -42,4 +42,4 @@ sources:
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we build agent workflows for real business processes (lead qualification, document processing, support triage), starting simple and adding agents only where they earn their place.
 
-[Plan an AI automation](/services/mern-nextjs-development).
+[Plan an AI automation](/services/custom-web-app-development).

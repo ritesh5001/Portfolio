@@ -4,7 +4,7 @@ description: "MVPs, SaaS dashboards, marketplaces and AI features for Bengaluru 
 date: 2026-10-01
 keyword: "web development company in bangalore"
 tags: ["India", "Bengaluru", "Software Development", "AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 city: "Bengaluru"
 ---
 
@@ -55,4 +55,4 @@ For most web products: Next.js, TypeScript, Node.js, PostgreSQL with Prisma, dep
 ### Do you build mobile apps?
 I focus on web: responsive web apps and progressive web apps. For Android apps, NextGen Fusion's team can help.
 
-More on the stack on the [MERN & Next.js service page](/services/mern-nextjs-development), or see guides for other cities in the [India guide](/blog/website-development-in-india). Building something? [Let's talk](/hire-web-developer-in-lucknow).
+More on the stack on the [custom web app service page](/services/custom-web-app-development), or see guides for other cities in the [India guide](/blog/website-development-in-india). Building something? [Let's talk](/hire-web-developer-in-lucknow).

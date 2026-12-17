@@ -4,7 +4,7 @@ description: "AI racks now draw far more power than air can cool, so liquid cool
 date: 2026-10-31T11:18:00+05:30
 keyword: "liquid cooling data center"
 tags: ["Data Centres", "AI", "Infrastructure"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/liquid-cooling-gigawatt-data-centers.jpg"
 imageAlt: "Liquid-cooled server corridor representing liquid cooling in AI data centres"
 sources:
@@ -40,4 +40,4 @@ A large AI campus can now need as much power as a city. That's why data-centre s
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we build lean applications and right-size AI usage, because the cheapest compute is the compute you don't need.
 
-[Build an efficient web app or AI feature](/services/mern-nextjs-development).
+[Build an efficient web app or AI feature](/services/custom-web-app-development).

@@ -4,7 +4,7 @@ description: "TSMC's September 2026 revenue was NT$511.86B, up 54.6% year on yea
 date: 2026-10-29T16:24:00+05:30
 keyword: "tsmc monthly revenue"
 tags: ["Semiconductors", "AI", "Tech News"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/tsmc-monthly-sales-ai-demand.jpg"
 imageAlt: "Glowing chip with a rising sales chart representing TSMC monthly revenue"
 sources:
@@ -40,4 +40,4 @@ Some coverage called September a record month, but August set the monthly record
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and web development company in Lucknow, we help businesses add AI where it pays off: support assistants, smart search and content tools built to get cheaper over time.
 
-[Talk to me about AI for your business](/services/mern-nextjs-development).
+[Talk to me about AI for your business](/services/custom-web-app-development).

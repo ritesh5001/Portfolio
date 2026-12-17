@@ -4,7 +4,7 @@ description: "AI avatars can now speak, listen and respond on video in real time
 date: 2026-11-03T10:09:00+05:30
 keyword: "ai video avatar"
 tags: ["AI", "Video", "Deepfakes"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/real-time-video-ai-avatars.jpg"
 imageAlt: "Translucent AI brain representing real-time AI video avatars"
 sources:

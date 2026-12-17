@@ -4,7 +4,7 @@ description: "From 2027, Node.js ships one major release each April and every re
 date: 2026-10-22T19:39:00+05:30
 keyword: "node.js release schedule"
 tags: ["Node.js", "Backend", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/nodejs-new-release-model-27-alpha.jpg"
 imageAlt: "Rocket and calendar ring representing the new yearly Node.js release schedule"
 sources:
@@ -41,4 +41,4 @@ The Node.js project is maintained mostly by volunteers, and backporting security
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our Node.js development company in Lucknow, client backends move to the newest LTS within a few months of its October promotion, with CI testing against it before that. With one release a year, that becomes an easy annual routine.
 
-[Need help maintaining a Node.js app?](/services/mern-nextjs-development)
+[Need help maintaining a Node.js app?](/services/custom-web-app-development)

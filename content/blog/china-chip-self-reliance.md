@@ -4,7 +4,7 @@ description: "China reportedly wants 70% of chip wafers sourced locally by end-2
 date: 2026-10-25T22:14:00+05:30
 keyword: "china chip self reliance"
 tags: ["Semiconductors", "Geopolitics", "AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/china-chip-self-reliance.jpg"
 imageAlt: "Red chip in a factory representing China's semiconductor self-reliance push"
 sources:
@@ -38,4 +38,4 @@ Don't tie your product to one AI provider or region. Keep model calls behind an 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, we build AI features that can switch providers as the market shifts.
 
-[Build a resilient AI product](/services/mern-nextjs-development).
+[Build a resilient AI product](/services/custom-web-app-development).

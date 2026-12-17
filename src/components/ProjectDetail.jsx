@@ -11,6 +11,10 @@ export default function ProjectDetail({ project, previous, next }) {
     { project: previous, label: "Previous project" },
     { project: next, label: "Next project" },
   ].filter((item) => item.project);
+  // Section numbers follow the sections actually shown: results are optional.
+  const hasResults = project.results?.length > 0;
+  const sectionNumber = (n) =>
+    String(n + (hasResults && n > 1 ? 1 : 0)).padStart(2, "0");
   return (
     <div className="case-study project-editorial">
       <main id="main-content" className="content-page">
@@ -132,9 +136,25 @@ export default function ProjectDetail({ project, previous, next }) {
               <h2>Project Overview</h2>
               <p className="case-overview-copy">{project.description}</p>
             </section>
+            {hasResults && (
+              <section className="case-story-section" data-motion-reveal="rise">
+                <span className="case-section-number">
+                  02 / What it delivered
+                </span>
+                <h2>Client Results</h2>
+                <dl className="case-results">
+                  {project.results.map((result) => (
+                    <div key={result.label}>
+                      <dt>{result.label}</dt>
+                      <dd>{result.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </section>
+            )}
             <section className="case-story-section" data-motion-reveal="rise">
               <span className="case-section-number">
-                02 / What went into it
+                {sectionNumber(2)} / What went into it
               </span>
               <h2>Key Deliverables</h2>
               <ol className="case-deliverables">
@@ -148,7 +168,9 @@ export default function ProjectDetail({ project, previous, next }) {
               </ol>
             </section>
             <section className="case-story-section" data-motion-reveal="rise">
-              <span className="case-section-number">03 / Under the hood</span>
+              <span className="case-section-number">
+                {sectionNumber(3)} / Under the hood
+              </span>
               <h2>Tech Stack</h2>
               <div className="case-tech-stack">
                 {project.tech.map((tech, index) => (

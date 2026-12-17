@@ -4,7 +4,7 @@ description: "React Server Components render on the server and send less JavaScr
 date: 2026-11-10T11:34:00+05:30
 keyword: "react server components"
 tags: ["React", "Next.js", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/react-server-components-nextjs.jpg"
 imageAlt: "Cloud blocks and app wireframes representing React Server Components"
 sources:
@@ -64,4 +64,4 @@ Server-rendered content is in the HTML for search engines and AI crawlers, and l
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our Next.js development company in Lucknow, we build App Router projects with a clean server/client split: fast for users, readable for search engines.
 
-[Build a fast Next.js site with me](/services/mern-nextjs-development).
+[Build a fast Next.js site with me](/services/custom-web-app-development).

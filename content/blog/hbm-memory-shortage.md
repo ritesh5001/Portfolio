@@ -4,7 +4,7 @@ description: "AI chips are absorbing the world's memory supply: HBM is sold out 
 date: 2026-10-30T08:01:00+05:30
 keyword: "hbm memory shortage"
 tags: ["Semiconductors", "AI", "Hardware"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/hbm-memory-shortage.jpg"
 imageAlt: "Stacked memory chips representing the HBM memory shortage"
 sources:
@@ -39,4 +39,4 @@ Figures vary between reports, so treat specific percentages as indicative.
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our web and software development company in Lucknow, we build lean web apps that run comfortably on modest hosting, which keeps clients' monthly infrastructure bills low.
 
-[Get an efficient, fast web app](/services/mern-nextjs-development).
+[Get an efficient, fast web app](/services/custom-web-app-development).

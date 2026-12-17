@@ -4,7 +4,7 @@ description: "Humanoid robots like Tesla's Optimus are moving from demos to pilo
 date: 2026-11-05T10:20:00+05:30
 keyword: "humanoid robots 2026"
 tags: ["AI", "Robotics", "Tech News"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/humanoid-home-robots.jpg"
 imageAlt: "Humanoid and home robots"
 sources:
@@ -41,4 +41,4 @@ Every robot fleet needs software around it: monitoring dashboards, scheduling, m
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we build dashboards, monitoring and integration software for operations teams.
 
-[Talk to me about operations software](/services/mern-nextjs-development).
+[Talk to me about operations software](/services/custom-web-app-development).

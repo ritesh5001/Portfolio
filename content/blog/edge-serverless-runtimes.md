@@ -4,7 +4,7 @@ description: "Edge functions and serverless runtimes run code close to users wit
 date: 2026-11-10T09:46:00+05:30
 keyword: "edge vs serverless"
 tags: ["Web Development", "Cloud", "Performance"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/edge-serverless-runtimes.jpg"
 imageAlt: "World map network representing edge and serverless runtimes"
 sources:
@@ -49,4 +49,4 @@ Platform features can conflict with app code. On this site, a host-level redirec
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our web development company in Lucknow, we deploy Next.js and Node.js apps on Vercel, AWS and other platforms, choosing edge, serverless or servers per feature.
 
-[Talk to me about your app's architecture](/services/mern-nextjs-development).
+[Talk to me about your app's architecture](/services/custom-web-app-development).

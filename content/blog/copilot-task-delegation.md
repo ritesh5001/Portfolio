@@ -4,7 +4,7 @@ description: "GitHub Copilot can now take an issue, work in the background and o
 date: 2026-10-27T20:06:00+05:30
 keyword: "copilot coding agent"
 tags: ["AI", "GitHub Copilot", "Developer Tools"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/copilot-task-delegation.jpg"
 imageAlt: "Person relaxing while AI handles floating tasks, representing Copilot task delegation"
 sources:
@@ -47,4 +47,4 @@ sources:
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we delegate well-scoped tasks like tests, upgrades and repetitive changes to coding agents. Humans own the architecture and review every change. That's how we deliver faster without lowering standards.
 
-[Build your project with a modern workflow](/services/mern-nextjs-development).
+[Build your project with a modern workflow](/services/custom-web-app-development).

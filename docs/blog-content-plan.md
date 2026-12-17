@@ -47,7 +47,7 @@ Your deepest experience: most of the 68 live sites.
 - shopify razorpay india / shopify cost india
 - migrate woocommerce to shopify
 
-### D. Next.js and MERN engineering → `/services/mern-nextjs-development`
+### D. Custom web apps, CRMs and Next.js engineering → `/services/custom-web-app-development`
 Developer audience; the posts most likely to earn links.
 - react seo / react app not indexed
 - err_too_many_redirects vercel
@@ -56,7 +56,7 @@ Developer audience; the posts most likely to earn links.
 - socket.io chat next.js
 - next.js vs wordpress
 
-### E. AI features in real products → `/services/mern-nextjs-development`
+### E. AI features in real products → `/services/custom-web-app-development`
 - chatbot long term memory pinecone
 - gemini api chatbot node.js
 - groq ai trip planner

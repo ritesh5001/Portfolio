@@ -4,7 +4,7 @@ description: "Node.js 26 becomes Active LTS on Oct 28, 2026, with the Temporal A
 date: 2026-10-27T18:04:00+05:30
 keyword: "node.js 26 lts"
 tags: ["Node.js", "Backend", "JavaScript"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/nodejs-26-lts-temporal-api.jpg"
 imageAlt: "Green hexagon with an LTS badge representing Node.js 26 LTS"
 sources:
@@ -46,4 +46,4 @@ The usual upgrade snags are native modules (image processing, database drivers, 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our Node.js development company in Lucknow, we keep client backends on supported LTS releases and handle upgrades as routine maintenance.
 
-[Need a Node.js upgrade or ongoing maintenance?](/services/mern-nextjs-development)
+[Need a Node.js upgrade or ongoing maintenance?](/services/custom-web-app-development)

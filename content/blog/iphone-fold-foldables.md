@@ -4,7 +4,7 @@ description: "Foldables are going mainstream, with an Apple foldable widely repo
 date: 2026-10-28T22:04:00+05:30
 keyword: "foldable phone web design"
 tags: ["Mobile", "Web Design", "Apple"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/iphone-fold-foldables.jpg"
 imageAlt: "Book-style foldable phone representing foldable screens and responsive web design"
 sources:

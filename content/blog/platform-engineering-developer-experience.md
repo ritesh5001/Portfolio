@@ -4,7 +4,7 @@ description: "Platform engineering gives developers a paved road: templates, CI/
 date: 2026-11-01T11:07:00+05:30
 keyword: "platform engineering"
 tags: ["DevOps", "Developer Experience", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/platform-engineering-developer-experience.jpg"
 imageAlt: "Cloud blocks and pipeline wireframes representing platform engineering"
 sources:
@@ -38,4 +38,4 @@ Track a few simple numbers: time from "new project" to first deploy, time from m
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our web and software development company in Lucknow, every project starts from a tested template with CI, preview deployments and automated releases. Clients see working previews from day one, and handover is clean because everything is documented and automated.
 
-[Start a project on a solid foundation](/services/mern-nextjs-development).
+[Start a project on a solid foundation](/services/custom-web-app-development).

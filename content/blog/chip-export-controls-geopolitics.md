@@ -4,7 +4,7 @@ description: "US export controls, China's response and shifting rules on Nvidia 
 date: 2026-10-26T12:16:00+05:30
 keyword: "chip export controls"
 tags: ["Semiconductors", "Geopolitics", "AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/chip-export-controls-geopolitics.jpg"
 imageAlt: "World map with a gated chip representing chip export controls"
 sources:
@@ -37,4 +37,4 @@ Keep AI features portable: model calls behind one interface, a second provider r
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, we design AI products with that portability from day one.
 
-[Plan a portable AI product](/services/mern-nextjs-development).
+[Plan a portable AI product](/services/custom-web-app-development).

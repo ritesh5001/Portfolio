@@ -9,7 +9,7 @@ export const servicePages = [
     areaServed: "Lucknow",
     title: "WordPress & WooCommerce Developer in Lucknow — Ritesh Kumar Giri",
     description:
-      "Freelance WordPress and WooCommerce developer in Lucknow. Product catalogues, payment gateways, filtering and checkout work across 65+ live client sites and stores in India.",
+      "Freelance WordPress and WooCommerce developer in Lucknow. Product catalogues, payment gateways, filtering and checkout work across 70+ live client sites and stores in India.",
     intro:
       "Most of the stores I have shipped run on WooCommerce. It is the right answer when a business wants to own its catalogue, its customer data and its checkout without paying a platform fee on every order — and when the product model is ordinary enough that a platform will not fight you.",
     sections: [
@@ -60,13 +60,13 @@ export const servicePages = [
     relatedProjects: ["tatvivahtrends", "mahhika", "kalamohini"],
   },
   {
-    slug: "mern-nextjs-development",
-    name: "MERN & Next.js Development",
-    shortName: "MERN & Next.js",
+    slug: "custom-web-app-development",
+    name: "Custom Web Apps & CRM Development",
+    shortName: "Custom Web Apps & CRM",
     areaServed: "India",
-    title: "MERN & Next.js Developer in Lucknow — Ritesh Kumar Giri",
+    title: "Custom Web App & CRM Developer in Lucknow — Ritesh Kumar Giri",
     description:
-      "Freelance MERN and Next.js developer building custom platforms: multi-vendor marketplaces, B2B quoting engines, real-time dashboards and AI-powered products.",
+      "Freelance developer building custom platforms: CRMs, multi-vendor marketplaces, B2B quoting engines, real-time dashboards and AI-powered products.",
     intro:
       "Some business models do not fit a storefront platform. Multi-vendor marketplaces with per-seller inventory and payouts, B2B quoting where the price depends on a negotiation, role-based approval chains, real-time messaging between parties. That is where a custom build earns its cost.",
     sections: [
@@ -75,7 +75,7 @@ export const servicePages = [
         body: "Data modelling and schema design, authentication with role-based access control, REST APIs, real-time features over Socket.IO, payment and transactional email integration, an admin surface the client can actually operate, and deployment with CI/CD.",
       },
       {
-        heading: "Why Next.js",
+        heading: "Why server rendering",
         body: "Server rendering means the pages are in the HTML, which matters for anything that has to be found in search. It also means the first paint does not wait on a JavaScript bundle — the difference between a fast site and a slow one on a mid-range phone.",
       },
       {

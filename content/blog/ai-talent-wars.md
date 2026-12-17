@@ -4,7 +4,7 @@ description: "Top AI researchers command eight-figure packages and switch labs o
 date: 2026-11-11T16:05:00+05:30
 keyword: "ai talent war"
 tags: ["AI", "Careers", "Tech Industry"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-talent-wars.jpg"
 imageAlt: "Human and robot hand building blocks representing the AI talent war"
 sources:
@@ -41,4 +41,4 @@ Almost no business competes for these researchers. But the talent war shapes the
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, we give businesses access to experienced engineers who build practical AI features, without the cost of a full in-house AI team.
 
-[Talk to me about your AI project](/services/mern-nextjs-development).
+[Talk to me about your AI project](/services/custom-web-app-development).

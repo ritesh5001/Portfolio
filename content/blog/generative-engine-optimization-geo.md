@@ -4,7 +4,7 @@ description: "Generative engine optimisation (GEO) helps your site get cited by 
 date: 2026-11-07T22:02:00+05:30
 keyword: "generative engine optimization"
 tags: ["SEO", "AI Search", "GEO"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/generative-engine-optimization-geo.jpg"
 imageAlt: "Search bar with chat bubbles and a rising arrow representing generative engine optimisation"
 sources:

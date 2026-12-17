@@ -4,7 +4,7 @@ description: "Ollama and vLLM let you run open-weight AI models on your own hard
 date: 2026-11-09T09:04:00+05:30
 keyword: "self hosted llm"
 tags: ["AI", "Open-Weight Models", "DevOps"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/self-hosted-llms-ollama-vllm.jpg"
 imageAlt: "Self-hosted AI models running on private servers"
 sources:
@@ -49,4 +49,4 @@ GPU rental or purchase, monitoring, scaling, security updates, model upgrades, a
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we build AI features that run on hosted APIs or self-hosted open models, chosen by each client's data rules and budget.
 
-[Talk to me about private AI](/services/mern-nextjs-development).
+[Talk to me about private AI](/services/custom-web-app-development).

@@ -4,7 +4,7 @@ description: "Most of your app is other people's code. A practical software supp
 date: 2026-10-19T13:55:00+05:30
 keyword: "software supply chain security"
 tags: ["Security", "DevOps", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/software-supply-chain-security.jpg"
 imageAlt: "Server racks and code representing software supply chain security"
 sources:
@@ -44,4 +44,4 @@ Frameworks like SLSA describe how to mature this further. The list above covers 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our web and software development company in Lucknow, every project ships with lockfiles, CI checks and secrets handled properly, as the default rather than an add-on.
 
-[Get a security-minded build or audit](/services/mern-nextjs-development).
+[Get a security-minded build or audit](/services/custom-web-app-development).

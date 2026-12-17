@@ -4,7 +4,7 @@ description: "Nvidia guided Q3 FY2027 revenue to about $108B, with results expec
 date: 2026-11-12T18:25:00+05:30
 keyword: "nvidia earnings preview"
 tags: ["Nvidia", "AI", "Semiconductors"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/nvidia-q3-fy27-earnings-preview.jpg"
 imageAlt: "Green chip with a growth chart representing Nvidia earnings"
 sources:
@@ -37,4 +37,4 @@ Nothing dramatic. Keep building AI features that pay for themselves today, desig
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, that's the approach behind every AI feature we ship.
 
-[Plan an AI feature with me](/services/mern-nextjs-development).
+[Plan an AI feature with me](/services/custom-web-app-development).

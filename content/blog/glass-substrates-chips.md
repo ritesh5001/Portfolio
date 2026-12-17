@@ -4,7 +4,7 @@ description: "Intel, TSMC and Samsung are racing to replace organic chip substra
 date: 2026-10-18T21:31:00+05:30
 keyword: "glass substrates chips"
 tags: ["Semiconductors", "Advanced Packaging", "India"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/glass-substrates-chips.jpg"
 imageAlt: "Transparent glass chip substrate representing next-generation semiconductor packaging"
 sources:
@@ -40,4 +40,4 @@ Because it's part of why AI keeps getting cheaper. Better packaging means more c
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software and AI development company in Lucknow, we build products that benefit from that curve: AI features that get faster and cheaper as the hardware improves.
 
-[See how I build AI-powered software](/services/mern-nextjs-development).
+[See how I build AI-powered software](/services/custom-web-app-development).

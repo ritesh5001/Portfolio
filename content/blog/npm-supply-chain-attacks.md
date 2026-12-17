@@ -4,7 +4,7 @@ description: "The Shai-Hulud worm and its clones hit hundreds of npm packages in
 date: 2026-10-24T13:42:00+05:30
 keyword: "npm supply chain attack"
 tags: ["Security", "Node.js", "JavaScript"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/npm-supply-chain-attacks.jpg"
 imageAlt: "Chain links with a malicious package and a shield representing npm supply chain attacks"
 sources:
@@ -40,4 +40,4 @@ According to Palo Alto Networks' Unit 42, the original Shai-Hulud in September 2
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our Node.js development company in Lucknow, these controls are standard on every client project, because one bad dependency can expose a whole business.
 
-[Get your project's security reviewed](/services/mern-nextjs-development).
+[Get your project's security reviewed](/services/custom-web-app-development).

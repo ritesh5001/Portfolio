@@ -4,7 +4,7 @@ description: "TechInsights projects chipmaking emissions near 247 million tonnes
 date: 2026-11-11T11:29:00+05:30
 keyword: "semiconductor carbon emissions"
 tags: ["Semiconductors", "Sustainability", "AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/chip-carbon-emissions.jpg"
 imageAlt: "Green chip with smoke representing semiconductor carbon emissions"
 sources:

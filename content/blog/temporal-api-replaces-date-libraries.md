@@ -4,7 +4,7 @@ description: "Temporal reached Stage 4 in 2026 and is on by default in Node.js 2
 date: 2026-10-21T10:21:00+05:30
 keyword: "javascript temporal api"
 tags: ["JavaScript", "Node.js", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/temporal-api-replaces-date-libraries.jpg"
 imageAlt: "Clock and globe representing the JavaScript Temporal API for dates and time zones"
 sources:
@@ -56,4 +56,4 @@ Booking systems, delivery estimates and IST-to-UTC conversions are where Tempora
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our Node.js and web development company in Lucknow, we build on current LTS runtimes and adopt platform features like Temporal where they cut bugs.
 
-[See how I build web apps](/services/mern-nextjs-development).
+[See how I build web apps](/services/custom-web-app-development).

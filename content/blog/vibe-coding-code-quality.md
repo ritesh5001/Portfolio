@@ -4,7 +4,7 @@ description: "Vibe coding, building software by prompting AI and accepting what 
 date: 2026-11-12T12:16:00+05:30
 keyword: "vibe coding"
 tags: ["AI", "Code Quality", "Developer Tools"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/vibe-coding-code-quality.jpg"
 imageAlt: "Human and robot coding side by side representing vibe coding"
 sources:
@@ -43,4 +43,4 @@ A classic failure: the prototype works beautifully, but nobody checked authorisa
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we take vibe-coded prototypes and turn them into secure, tested, maintainable products, without throwing away what already works.
 
-[Get your prototype production-ready](/services/mern-nextjs-development).
+[Get your prototype production-ready](/services/custom-web-app-development).

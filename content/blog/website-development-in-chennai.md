@@ -4,7 +4,7 @@ description: "Websites for Chennai manufacturers and industrial firms: product c
 date: 2026-10-01
 keyword: "website development in chennai"
 tags: ["India", "Chennai", "Website Development", "B2B"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 city: "Chennai"
 ---
 

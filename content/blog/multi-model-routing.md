@@ -4,7 +4,7 @@ description: "Apps now route each AI request to the best model for the job: chea
 date: 2026-10-23T10:49:00+05:30
 keyword: "multi model routing"
 tags: ["AI", "AI Development", "Cost Optimisation"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/multi-model-routing.jpg"
 imageAlt: "Robots on separate road lanes representing multi-model AI routing"
 sources:
@@ -38,4 +38,4 @@ Hosted gateways such as OpenRouter make it easy to reach many models through one
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, routing is standard in the AI features we build. Clients see predictable monthly bills, and their product keeps working when one provider has an outage.
 
-[Plan a cost-efficient AI feature](/services/mern-nextjs-development).
+[Plan a cost-efficient AI feature](/services/custom-web-app-development).

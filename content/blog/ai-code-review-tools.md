@@ -4,7 +4,7 @@ description: "AI code review catches real bugs and saves reviewer time, but it m
 date: 2026-10-18T10:29:00+05:30
 keyword: "ai code review tools"
 tags: ["AI", "Developer Tools", "Code Quality"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-code-review-tools.jpg"
 imageAlt: "Robot hand with magnifying glass checking code representing AI code review"
 sources:

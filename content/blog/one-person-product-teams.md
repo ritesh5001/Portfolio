@@ -4,7 +4,7 @@ description: "AI coding agents and tools now let one developer build, ship and r
 date: 2026-10-29T18:33:00+05:30
 keyword: "solo developer ai"
 tags: ["AI", "Startups", "Developer Tools"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/one-person-product-teams.jpg"
 imageAlt: "One developer surrounded by helpful robots representing one-person product teams"
 sources:
@@ -42,4 +42,4 @@ The skill that matters most is no longer typing speed. It's **specifying clearly
 
 This is how a growing share of client work gets done: a small, experienced, AI-assisted team delivering what clients assume needs a much larger one. Through [NextGen Fusion](https://www.nextgenfusion.in), my web and software development company in Lucknow, I can bring in more people when a project needs them, but a lot of products don't.
 
-[Build your product with a lean team](/services/mern-nextjs-development).
+[Build your product with a lean team](/services/custom-web-app-development).

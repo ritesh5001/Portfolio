@@ -4,7 +4,7 @@ description: "AI features can quietly become your biggest cloud cost. Practical 
 date: 2026-10-26T18:13:00+05:30
 keyword: "ai inference cost optimization"
 tags: ["AI", "Cloud", "Cost Optimisation"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/finops-ai-inference-costs.jpg"
 imageAlt: "Coins and graphs representing AI inference cost optimisation"
 sources:
@@ -39,4 +39,4 @@ Track **cost per successful outcome**: per resolved support ticket, per generate
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, cost tracking and budgets are built into every AI feature we ship, so clients see exactly what AI costs and what it returns.
 
-[Plan a cost-efficient AI feature](/services/mern-nextjs-development).
+[Plan a cost-efficient AI feature](/services/custom-web-app-development).

@@ -482,6 +482,12 @@
   color: #787871;
   overflow-wrap: anywhere;
 }
+.directory-card-info p.directory-result {
+  font-size: 12px;
+  margin-top: 10px;
+  color: #3d3d37;
+  line-height: 1.45;
+}
 .directory-card-links {
   margin-top: 18px;
   display: flex;
@@ -833,6 +839,28 @@
   font-size: 14px;
   color: #51514a;
   line-height: 1.6;
+}
+.case-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  border-top: 1px solid var(--rule);
+}
+.case-results > div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+  padding: 22px 20px 22px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.case-results dd {
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.case-results dt {
+  font-size: 13px;
+  color: #51514a;
+  line-height: 1.5;
 }
 .case-tech-stack {
   display: flex;

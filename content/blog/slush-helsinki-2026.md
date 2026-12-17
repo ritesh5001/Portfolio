@@ -4,7 +4,7 @@ description: "Slush runs Nov 18–19 in Helsinki, with 12,000+ attendees and one
 date: 2026-11-13T18:55:00+05:30
 keyword: "slush 2026"
 tags: ["Startups", "Tech Events", "Fundraising"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/slush-helsinki-2026.jpg"
 imageAlt: "Nordic startup event venue representing Slush 2026 in Helsinki"
 sources:
@@ -45,4 +45,4 @@ Many founders spend weeks on the deck and ignore the website investors check rig
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software and web development company in Lucknow and Mumbai, we build MVPs and startup websites that hold up when investors look closely.
 
-[Get your MVP or startup site investor-ready](/services/mern-nextjs-development).
+[Get your MVP or startup site investor-ready](/services/custom-web-app-development).

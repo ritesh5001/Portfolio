@@ -4,7 +4,7 @@ description: "GitHub Universe 2026 runs Oct 28–29 in San Francisco, focused on
 date: 2026-10-26T11:05:00+05:30
 keyword: "github universe 2026"
 tags: ["AI", "Developer Tools", "GitHub Copilot"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/github-universe-2026-ai-agents.jpg"
 imageAlt: "Conference crowd at a tech stage representing GitHub Universe 2026"
 sources:
@@ -37,4 +37,4 @@ Some session details come from third-party coverage, so check GitHub's official 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, AI agents handle well-scoped tasks like tests, refactors and boilerplate, while every change still gets human review and automated checks. Clients get faster delivery without lower standards.
 
-[Start a project built this way](/services/mern-nextjs-development).
+[Start a project built this way](/services/custom-web-app-development).

@@ -4,7 +4,7 @@ description: "Context engineering is designing everything an AI model sees: inst
 date: 2026-10-22T16:13:00+05:30
 keyword: "context engineering"
 tags: ["AI", "AI Agents", "AI Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/context-engineering.jpg"
 imageAlt: "Layered browser windows feeding an AI brain representing context engineering"
 sources:
@@ -43,4 +43,4 @@ I learned this building JARVIS AI, a chat platform with long-term memory on Gemi
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, context design is where we spend our effort on AI chatbots, knowledge assistants and agents.
 
-[Plan your AI feature](/services/mern-nextjs-development).
+[Plan your AI feature](/services/custom-web-app-development).

@@ -4,7 +4,7 @@ description: "Google's EmbeddingGemma 2 runs multimodal embeddings on a phone. W
 date: 2026-11-04T13:24:00+05:30
 keyword: "embeddinggemma 2"
 tags: ["AI", "On-Device AI", "Search"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/on-device-embedding-models.jpg"
 imageAlt: "Phone and laptop with AI chip waves representing on-device embedding models"
 sources:
@@ -45,4 +45,4 @@ Flexible output sizes are a practical win: smaller vectors mean cheaper storage 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we build semantic search and AI assistants for e-commerce catalogues and document libraries, choosing on-device, self-hosted or API models based on privacy and cost.
 
-[Add AI search to your site](/services/mern-nextjs-development).
+[Add AI search to your site](/services/custom-web-app-development).

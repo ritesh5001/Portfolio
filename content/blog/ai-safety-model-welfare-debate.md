@@ -4,7 +4,7 @@ description: "Anthropic now bars sustained cruelty toward Claude, reviving the m
 date: 2026-11-10T22:10:00+05:30
 keyword: "ai model welfare"
 tags: ["AI", "AI Safety", "Ethics"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-safety-model-welfare-debate.jpg"
 imageAlt: "Keyhole in a cube representing AI safety and model welfare"
 sources:
@@ -43,4 +43,4 @@ Very little changes in practice. Normal business use isn't affected. What does m
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we build AI assistants with clear policies, abuse handling and human escalation built in.
 
-[Plan a responsible AI feature](/services/mern-nextjs-development).
+[Plan a responsible AI feature](/services/custom-web-app-development).

@@ -4,7 +4,7 @@ description: "Google and OpenAI are converging on SynthID watermarks and C2PA co
 date: 2026-10-19T09:36:00+05:30
 keyword: "deepfake detection"
 tags: ["AI", "Security", "Deepfakes"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/deepfake-detection-watermarking.jpg"
 imageAlt: "Magnifier and shield representing deepfake detection and AI watermarking"
 sources:

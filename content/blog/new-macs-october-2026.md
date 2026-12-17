@@ -4,7 +4,7 @@ description: "Reports point to an M6 MacBook Pro and M6 iMacs around late Octobe
 date: 2026-10-23T16:13:00+05:30
 keyword: "m6 macbook pro"
 tags: ["Apple", "Hardware", "Developer Tools"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/new-macs-october-2026.jpg"
 imageAlt: "Laptop and compact desktop with a chip representing Apple's M6 Macs"
 sources:

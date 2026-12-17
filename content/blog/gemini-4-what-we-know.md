@@ -4,7 +4,7 @@ description: "Google confirmed Gemini 4 is in training. What's official, what's 
 date: 2026-10-15T20:06:00+05:30
 keyword: "gemini 4 release date"
 tags: ["AI", "Google Gemini", "AI Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/gemini-4-what-we-know.jpg"
 imageAlt: "Glowing AI sphere representing Google's Gemini 4 model"
 sources:
@@ -40,4 +40,4 @@ The release date. 9to5Google's November-or-December estimate is reasonable infer
 
 At [NextGen Fusion](https://www.nextgenfusion.in), my web and software development company in Lucknow, we build AI features (support assistants, search and document Q&A) so that the model can be swapped without touching the rest of the app. When a model like Gemini 4 ships, clients get the upgrade after testing, not after a rebuild.
 
-If you're planning an AI feature and want it built to outlast the next model release, [here's how I work with clients](/services/mern-nextjs-development).
+If you're planning an AI feature and want it built to outlast the next model release, [here's how I work with clients](/services/custom-web-app-development).

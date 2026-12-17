@@ -4,7 +4,7 @@ description: "Entry-level developer hiring has fallen while experienced develope
 date: 2026-11-13T07:40:00+05:30
 keyword: "ai impact on developer jobs"
 tags: ["Careers", "AI", "Software Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-and-developer-jobs.jpg"
 imageAlt: "Developer at a laptop with AI representing AI and the developer job market"
 sources:

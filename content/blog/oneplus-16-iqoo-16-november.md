@@ -4,7 +4,7 @@ description: "iQOO 16 is confirmed for India with no date yet; OnePlus 16 may sk
 date: 2026-11-12T14:20:00+05:30
 keyword: "oneplus 16 india launch"
 tags: ["Mobile", "Android", "India"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 sources:
   - title: "Digit: iQOO 16 India launch confirmed at IMC 2026"
     url: "https://www.digit.in/news/mobile-phones/iqoo-16-india-launch-confirmed-at-imc-2026-check-expected-price-specifications-and-more-details.html"

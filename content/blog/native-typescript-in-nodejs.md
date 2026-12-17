@@ -4,7 +4,7 @@ description: "Node.js now runs TypeScript directly by stripping types, stable si
 date: 2026-10-29T15:10:00+05:30
 keyword: "node.js typescript type stripping"
 tags: ["Node.js", "TypeScript", "Backend"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 sources:
   - title: "Node.js docs: TypeScript (type stripping)"
     url: "https://nodejs.org/download/rc/v25.0.0-rc.2/docs/api/typescript.html"
@@ -49,4 +49,4 @@ A sensible setup for backends: write "erasable-only" TypeScript (the `erasableSy
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our Node.js and TypeScript development company in Lucknow, we use type stripping for scripts and services where it simplifies the toolchain, and keep strict type checking in CI.
 
-[Build a TypeScript backend with me](/services/mern-nextjs-development).
+[Build a TypeScript backend with me](/services/custom-web-app-development).

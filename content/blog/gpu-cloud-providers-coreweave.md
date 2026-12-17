@@ -4,7 +4,7 @@ description: "CoreWeave's revenue backlog passed $100 billion in 2026 as AI labs
 date: 2026-11-13T10:14:00+05:30
 keyword: "gpu cloud providers"
 tags: ["Cloud", "AI", "Infrastructure"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/gpu-cloud-providers-coreweave.jpg"
 imageAlt: "GPU cloud data centre representing CoreWeave and AI neoclouds"
 sources:
@@ -41,4 +41,4 @@ sources:
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we help clients decide between APIs, GPU clouds and self-hosting, and build so they can move as prices change.
 
-[Get advice on your AI infrastructure](/services/mern-nextjs-development).
+[Get advice on your AI infrastructure](/services/custom-web-app-development).

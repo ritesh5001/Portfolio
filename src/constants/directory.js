@@ -4,6 +4,9 @@
 // the live site. Screenshots live in /public/assets/directory/<slug>.webp and are
 // captured from the real site, never stock imagery.
 //
+// `result` is a verified, public figure for that client (from the live site or
+// the NextGen Fusion case study). Leave it out rather than estimate one.
+//
 // `offline: true` marks NextGen Fusion projects whose domain no longer serves
 // the site (checked in a browser). They are listed as archived work, unlinked.
 export const directoryCategories = [
@@ -27,6 +30,7 @@ export const directoryProjects = [
     url: "https://maribiz.ai/",
     category: "Custom",
     caseStudy: "maribiz",
+    result: "3,226+ vendors across 121 service categories",
   },
   {
     slug: "mail-maribiz-ai",
@@ -43,6 +47,15 @@ export const directoryProjects = [
     url: "https://cleanship.co/",
     category: "Service-based",
     caseStudy: null,
+    result: "310 service and port pages built, covering 13 UAE ports",
+  },
+  {
+    slug: "amerin-in",
+    name: "AMERIN",
+    domain: "amerin.in",
+    url: "https://amerin.in/",
+    category: "Jewelry",
+    caseStudy: null,
   },
   {
     slug: "tatvivahtrends-com",
@@ -51,6 +64,7 @@ export const directoryProjects = [
     url: "https://tatvivahtrends.com/",
     category: "Fashion & Clothing",
     caseStudy: "tatvivahtrends",
+    result: "3,000+ products listed",
   },
   {
     slug: "vayue-in",
@@ -227,6 +241,7 @@ export const directoryProjects = [
     url: "https://saurally.com/",
     category: "Other",
     caseStudy: "saurally",
+    result: "40+ solar products listed",
   },
   {
     slug: "unitexfashion-in",
@@ -475,6 +490,7 @@ export const directoryProjects = [
     url: "https://krushidoctor.com/",
     category: "Service-based",
     caseStudy: "krushidoctor",
+    result: "Serving 1.2 lakh+ farmers with 100+ products",
   },
   {
     slug: "khyationlinemart-in",
@@ -539,6 +555,7 @@ export const directoryProjects = [
     url: "https://deetoo.in/",
     category: "Other",
     caseStudy: null,
+    result: "12 brands catalogued",
   },
   {
     slug: "jnsamart-in",
@@ -546,6 +563,55 @@ export const directoryProjects = [
     domain: "jnsamart.in",
     url: "https://jnsamart.in/",
     category: "Other",
+    caseStudy: null,
+  },
+  {
+    slug: "ktmona-com",
+    name: "KTMONA",
+    domain: "ktmona.com",
+    url: "https://www.ktmona.com/",
+    category: "Custom",
+    caseStudy: null,
+  },
+  {
+    slug: "marinesupercargo-com",
+    name: "Marine Super Cargo",
+    domain: "marinesupercargo.com",
+    url: "https://marinesupercargo.com/",
+    category: "Service-based",
+    caseStudy: null,
+  },
+  {
+    slug: "fusionoffice-online",
+    name: "Fusion Office",
+    domain: "fusionoffice.online",
+    url: "https://www.fusionoffice.online/",
+    category: "Custom",
+    caseStudy: null,
+    result: "647 free PDF, office and image tools",
+  },
+  {
+    slug: "sunterradevelopers-in",
+    name: "Sunterra Developers",
+    domain: "sunterradevelopers.in",
+    url: "https://sunterradevelopers.in/",
+    category: "Service-based",
+    caseStudy: null,
+  },
+  {
+    slug: "dilrubatravels-com",
+    name: "Dilruba Travels",
+    domain: "dilrubatravels.com",
+    url: "https://www.dilrubatravels.com/",
+    category: "Service-based",
+    caseStudy: null,
+  },
+  {
+    slug: "be-connect-co-uk",
+    name: "Beconect",
+    domain: "be-connect.co.uk",
+    url: "https://be-connect.co.uk/",
+    category: "Service-based",
     caseStudy: null,
   },
   {

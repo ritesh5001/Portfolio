@@ -4,7 +4,7 @@ description: "Rust and Go keep growing for performance-critical backends. When e
 date: 2026-10-23T18:27:00+05:30
 keyword: "rust vs go backend"
 tags: ["Backend", "Rust", "Go", "Node.js"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/rust-go-backends.jpg"
 imageAlt: "Robotic production line representing high-performance Rust and Go backends"
 sources:
@@ -47,4 +47,4 @@ Rewriting a working Node.js app in Rust is rarely worth it. What works is extrac
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our custom software development company in Lucknow, we default to Node.js and Next.js for web products and bring in Go or Rust only where the numbers justify it.
 
-[Discuss your backend architecture](/services/mern-nextjs-development).
+[Discuss your backend architecture](/services/custom-web-app-development).

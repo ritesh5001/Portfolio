@@ -4,7 +4,7 @@ description: "Web and software development for Hyderabad businesses: restaurant 
 date: 2026-10-01
 keyword: "website development in hyderabad"
 tags: ["India", "Hyderabad", "Software Development", "AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 city: "Hyderabad"
 ---
 
@@ -55,6 +55,6 @@ Yes, with online ordering and payment on your own site, connected to your kitche
 Yes. The assistant answers from your documents, can point to where each answer came from, and says when it doesn't know.
 
 ### Which tech stack do you use?
-Next.js, React, Node.js, PostgreSQL or MongoDB, deployed on Vercel or AWS, and WordPress or WooCommerce where a content-managed site is the better fit. More on the [MERN & Next.js page](/services/mern-nextjs-development).
+Next.js, React, Node.js, PostgreSQL or MongoDB, deployed on Vercel or AWS, and WordPress or WooCommerce where a content-managed site is the better fit. More on the [custom web app page](/services/custom-web-app-development).
 
 Guides for other cities are in the [India guide](/blog/website-development-in-india). Planning a build in Hyderabad? [Let's talk](/hire-web-developer-in-lucknow).

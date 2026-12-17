@@ -4,7 +4,7 @@ description: "Attackers use AI for convincing phishing, voice cloning and faster
 date: 2026-11-07T11:23:00+05:30
 keyword: "ai cyber attacks"
 tags: ["Security", "AI", "Small Business"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-powered-cyberattacks.jpg"
 imageAlt: "AI-powered cyberattacks and defences"
 sources:

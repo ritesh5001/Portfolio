@@ -4,7 +4,7 @@ description: "Coding agents now work alone for hours: migrating code, fixing tes
 date: 2026-11-09T13:05:00+05:30
 keyword: "ai coding agent"
 tags: ["AI", "Developer Tools", "AI Agents"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/long-running-coding-agents.jpg"
 imageAlt: "Robot typing at a keyboard through the night representing long-running coding agents"
 sources:
@@ -40,4 +40,4 @@ sources:
 
 Give agents well-specified, test-backed tasks, and review every pull request yourself. At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, that combination lets a small team deliver like a larger one, without handing judgement to a machine.
 
-[Build your project with a modern, AI-assisted workflow](/services/mern-nextjs-development).
+[Build your project with a modern, AI-assisted workflow](/services/custom-web-app-development).

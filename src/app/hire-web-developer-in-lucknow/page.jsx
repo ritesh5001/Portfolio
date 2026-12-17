@@ -32,9 +32,9 @@ const services = [
     body: "Theme development and storefront customisation for brands that would rather pay a platform fee than maintain their own infrastructure.",
   },
   {
-    name: "MERN & Next.js",
-    href: "/services/mern-nextjs-development",
-    body: "For business models a platform gets in the way of: multi-vendor marketplaces, B2B quoting engines, role-based dashboards, real-time messaging.",
+    name: "Custom Web Apps & CRM",
+    href: "/services/custom-web-app-development",
+    body: "For business models a platform gets in the way of: CRMs, multi-vendor marketplaces, B2B quoting engines, role-based dashboards, real-time messaging.",
   },
 ];
 

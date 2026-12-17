@@ -4,7 +4,7 @@ description: "Python tops TIOBE's October 2026 index at 19.23%, far ahead of C a
 date: 2026-10-28T12:28:00+05:30
 keyword: "python most popular language 2026"
 tags: ["Python", "AI", "Programming Languages"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/python-leads-tiobe.jpg"
 imageAlt: "Python snake wrapped around AI code representing Python's popularity"
 sources:

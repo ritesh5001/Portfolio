@@ -4,7 +4,7 @@ description: "Global chip sales passed $1 trillion through August 2026, years ah
 date: 2026-11-04T10:34:00+05:30
 keyword: "semiconductor sales 1 trillion"
 tags: ["Semiconductors", "AI", "Tech News"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/chip-industry-one-trillion-2026.jpg"
 imageAlt: "Golden tower of chips representing the trillion-dollar semiconductor industry"
 sources:
@@ -38,4 +38,4 @@ The hardware race is someone else's business. Your opportunity is using what it 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and web development company in Lucknow, that's exactly the work we do.
 
-[Talk to me about AI for your business](/services/mern-nextjs-development).
+[Talk to me about AI for your business](/services/custom-web-app-development).

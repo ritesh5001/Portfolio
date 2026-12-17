@@ -4,7 +4,7 @@ description: "TIOBE's October 2026 index has C++ at 8.87% and Java at 8.41%, wit
 date: 2026-11-01T15:59:00+05:30
 keyword: "c++ vs java 2026"
 tags: ["Programming Languages", "Java", "C++"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/cpp-passes-java.jpg"
 imageAlt: "Racing cars representing C++ and Java in the programming language rankings"
 sources:

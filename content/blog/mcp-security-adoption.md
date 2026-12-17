@@ -4,7 +4,7 @@ description: "The Model Context Protocol connects AI agents to your tools and da
 date: 2026-10-30T13:41:00+05:30
 keyword: "mcp security"
 tags: ["AI Agents", "Security", "MCP"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/mcp-security-adoption.jpg"
 imageAlt: "Plug connecting to shielded nodes representing MCP security"
 sources:
@@ -48,4 +48,4 @@ A well-known example is CVE-2025-6514 in the widely used `mcp-remote` package, r
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we build MCP servers and AI agents with authentication, scoped permissions and approval steps, because an agent with access to your business systems needs the same care as any other admin tool.
 
-[Plan a secure AI agent](/services/mern-nextjs-development).
+[Plan a secure AI agent](/services/custom-web-app-development).

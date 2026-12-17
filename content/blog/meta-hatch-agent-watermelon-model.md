@@ -4,7 +4,7 @@ description: "Reports say Meta is preparing Hatch, a paid AI agent, and a model 
 date: 2026-10-16T11:21:00+05:30
 keyword: "meta hatch ai agent"
 tags: ["AI", "AI Agents", "Meta"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/meta-hatch-agent-watermelon-model.jpg"
 imageAlt: "Glowing neural circuits representing Meta's Hatch AI agent"
 sources:
@@ -40,4 +40,4 @@ Meta owns WhatsApp, Instagram and Facebook: the places Indian customers already 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our web development company in Lucknow, this is now part of how we build sites: structured data, fast server-rendered pages, and product and service information that a person or an agent can read in one pass.
 
-If you want your website ready for search engines *and* AI agents, [see how I build sites](/hire-web-developer-in-lucknow) or [read about AI-ready web development](/services/mern-nextjs-development).
+If you want your website ready for search engines *and* AI agents, [see how I build sites](/hire-web-developer-in-lucknow) or [read about AI-ready web development](/services/custom-web-app-development).

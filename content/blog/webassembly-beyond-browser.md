@@ -4,7 +4,7 @@ description: "WebAssembly now runs on servers, at the edge and inside apps as a 
 date: 2026-11-13T15:21:00+05:30
 keyword: "webassembly server side"
 tags: ["WebAssembly", "Backend", "Performance"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/webassembly-beyond-browser.jpg"
 imageAlt: "Glowing binary cube surrounded by devices representing WebAssembly beyond the browser"
 sources:
@@ -47,4 +47,4 @@ Use Wasm for specific jobs: a performance-critical module, a plugin system, or s
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we pick runtimes per job (Node.js for product backends, Wasm or Rust where performance or isolation matters).
 
-[Talk to me about your architecture](/services/mern-nextjs-development).
+[Talk to me about your architecture](/services/custom-web-app-development).

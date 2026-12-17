@@ -4,7 +4,7 @@ description: "Container queries, :has(), nesting and cascade layers are now wide
 date: 2026-10-25T12:20:00+05:30
 keyword: "modern css features"
 tags: ["CSS", "Web Development", "Frontend"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 sources:
   - title: "MDN: CSS container queries"
     url: "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries"

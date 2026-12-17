@@ -4,7 +4,7 @@ description: "AI chips are built from chiplets joined by packaging like TSMC's C
 date: 2026-10-31T20:51:00+05:30
 keyword: "advanced chip packaging cowos"
 tags: ["Semiconductors", "Advanced Packaging", "AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/advanced-chip-packaging-cowos-chiplets.jpg"
 imageAlt: "Layered 3D chip package representing advanced packaging and chiplets"
 sources:
@@ -40,4 +40,4 @@ Packaging limits how many AI accelerators reach the market, which affects how qu
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, we build AI features to benefit as that capacity arrives: model-agnostic, cost-aware and easy to upgrade.
 
-[Talk to me about your AI feature](/services/mern-nextjs-development).
+[Talk to me about your AI feature](/services/custom-web-app-development).

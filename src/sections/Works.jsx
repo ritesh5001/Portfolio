@@ -36,7 +36,7 @@ export default function Works() {
         number="02"
         title="Projects"
         subtitle="Production Projects"
-        description="Selected products built for scale, reliability, and measurable user impact across real deployments."
+        description="Selected products running in production. Built across many technologies — custom code, WordPress, Shopify, CRMs and automation tools — chosen to fit each business."
       />
       <div className="project-grid">
         {projectCards.map((project, index) => (
@@ -83,9 +83,7 @@ export default function Works() {
               </span>
             </a>
             <div className="project-caption">
-              <span className="eyebrow">
-                0{index + 1} / Full-Stack Engineering
-              </span>
+              <span className="eyebrow">0{index + 1} / Live product</span>
               <div className="project-title-row">
                 <h3>{project.name}</h3>
                 <div className="project-links">
@@ -111,11 +109,9 @@ export default function Works() {
                 </div>
               </div>
               <p>{project.description}</p>
-              <ul className="project-tech">
-                {project.frameworks.map((framework) => (
-                  <li key={framework.id}>{framework.name}</li>
-                ))}
-              </ul>
+              {project.highlight && (
+                <p className="project-result">{project.highlight}</p>
+              )}
             </div>
           </article>
         ))}
@@ -188,11 +184,12 @@ export default function Works() {
                 </details>
               </>
             )}
-            <ul className="project-tech">
-              {project.tech.slice(0, project.featured ? 4 : 3).map((tech) => (
-                <li key={tech}>{tech}</li>
-              ))}
-            </ul>
+            {project.results?.[0] && (
+              <p className="project-result">
+                {project.results[0].value}{" "}
+                {project.results[0].label.toLowerCase()}
+              </p>
+            )}
             <div className="client-project-bottom">
               <span>{project.domain}</span>
               {project.liveUrl && (

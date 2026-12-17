@@ -4,7 +4,7 @@ description: "Small and distilled AI models now handle most everyday tasks at a 
 date: 2026-10-30T22:24:00+05:30
 keyword: "small language models"
 tags: ["AI", "AI Development", "Cost Optimisation"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/small-distilled-ai-models.jpg"
 imageAlt: "Small cubes representing compact, distilled AI models"
 sources:
@@ -47,4 +47,4 @@ Many products end up with a mix: small models for 80% of requests and a frontier
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we choose the smallest model that does each job well. That's how AI features stay fast and affordable at scale.
 
-[Plan an efficient AI feature](/services/mern-nextjs-development).
+[Plan an efficient AI feature](/services/custom-web-app-development).

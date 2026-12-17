@@ -802,6 +802,15 @@ details summary::-webkit-details-marker {
   color: #aaa;
   margin-right: 14px;
 }
+.project-result {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  border-top: 1px solid currentColor;
+  padding-top: 8px;
+  margin-top: 16px;
+}
 .client-section-heading {
   display: flex;
   justify-content: space-between;

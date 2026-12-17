@@ -4,7 +4,7 @@ description: "AI is turning fitness trackers into coaches that read your sleep, 
 date: 2026-11-02T08:08:00+05:30
 keyword: "ai fitness wearable"
 tags: ["AI", "Wearables", "Health Tech"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-wearables-fitness-coaches.jpg"
 imageAlt: "Fitness wearable with AI coaching visuals"
 sources:

@@ -16,7 +16,7 @@ import {
 const liveRounded = Math.floor(liveProjects.length / 5) * 5 + "+";
 const highlights = [
   { value: liveRounded, label: "live client websites" },
-  { value: "10+", label: "MERN applications" },
+  { value: "3,226+", label: "vendors onboarded on MariBiz" },
   { value: "4", label: "flagship projects" },
 ];
 
@@ -72,8 +72,12 @@ export default function About() {
           <h3 className="eyebrow">What I build</h3>
           <ul>
             <li>WordPress, WooCommerce and Shopify stores</li>
-            <li>Custom Next.js and MERN web apps</li>
-            <li>AI features, real-time chat, and APIs</li>
+            <li>Custom web apps, SaaS products and CRMs</li>
+            <li>AI features, automations, real-time chat and APIs</li>
+            <li>
+              Many stacks, CMSs and CRMs — picked to fit the business, not the
+              other way round
+            </li>
           </ul>
         </div>
         <div>

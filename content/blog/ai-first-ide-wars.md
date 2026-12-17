@@ -4,7 +4,7 @@ description: "AI code editors and coding agents compete hard: Cursor, Copilot, C
 date: 2026-11-09T14:28:00+05:30
 keyword: "ai code editor"
 tags: ["AI", "Developer Tools", "IDE"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-first-ide-wars.jpg"
 imageAlt: "Code editor with an AI arrow logo representing AI-first IDEs"
 sources:
@@ -48,4 +48,4 @@ The tools change every quarter. Those habits keep paying off whichever one you u
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we use AI editors and coding agents daily, with strict review and testing, so clients get faster delivery without lower quality.
 
-[Start a project with me](/services/mern-nextjs-development).
+[Start a project with me](/services/custom-web-app-development).

@@ -4,7 +4,7 @@ description: "Passkeys let users sign in with a fingerprint or face instead of a
 date: 2026-11-03T19:39:00+05:30
 keyword: "passkeys"
 tags: ["Security", "Authentication", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/passkeys-replacing-passwords.jpg"
 imageAlt: "Passkey authentication representing passwordless sign-in"
 sources:
@@ -42,4 +42,4 @@ For Indian e-commerce and fintech, where OTP fatigue and SIM-swap fraud are real
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our web development company in Lucknow, we build user accounts with modern authentication, including passkeys and OTP alternatives, for e-commerce stores, SaaS products and member portals.
 
-[Add secure login to your website](/services/mern-nextjs-development).
+[Add secure login to your website](/services/custom-web-app-development).

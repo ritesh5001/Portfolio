@@ -4,7 +4,7 @@ description: "ChatGPT, Gemini and Claude all sit near $20/month, while free tier
 date: 2026-11-01T14:13:00+05:30
 keyword: "ai pricing plans 2026"
 tags: ["AI", "Productivity", "Cost Optimisation"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-pricing-free-tiers.jpg"
 imageAlt: "Price tag and gift box representing AI pricing plans and free tiers"
 sources:

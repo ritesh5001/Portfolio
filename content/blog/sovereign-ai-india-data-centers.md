@@ -4,7 +4,7 @@ description: "The IndiaAI Mission has onboarded about 38,000 GPUs at subsidised 
 date: 2026-10-21T07:54:00+05:30
 keyword: "sovereign ai india"
 tags: ["India", "AI", "Data Centres"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/sovereign-ai-india-data-centers.jpg"
 imageAlt: "Data centre representing sovereign AI infrastructure in India"
 sources:
@@ -38,4 +38,4 @@ For most AI features you'll still use a mainstream API first. But if your produc
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, we build AI products that can run on global APIs or India-hosted models, depending on the client's data and compliance needs.
 
-[Plan your AI product with me](/services/mern-nextjs-development).
+[Plan your AI product with me](/services/custom-web-app-development).

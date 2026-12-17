@@ -4,7 +4,7 @@ description: "Google, Amazon, Microsoft, Meta, OpenAI and Anthropic all pursue c
 date: 2026-11-08T08:59:00+05:30
 keyword: "custom ai chips"
 tags: ["Semiconductors", "AI", "Cloud"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/companies-building-own-ai-chips.jpg"
 imageAlt: "Server racks and chip blueprints representing custom AI chips"
 sources:
@@ -38,4 +38,4 @@ You'll probably never choose a chip directly. You'll choose a model and a provid
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, we build AI features that stay portable across providers, so clients benefit as the hardware market evolves.
 
-[Plan a portable AI feature](/services/mern-nextjs-development).
+[Plan a portable AI feature](/services/custom-web-app-development).

@@ -11,8 +11,8 @@ const serviceLinks = [
   },
   { href: "/services/shopify-development", label: "Shopify Development" },
   {
-    href: "/services/mern-nextjs-development",
-    label: "MERN & Next.js Development",
+    href: "/services/custom-web-app-development",
+    label: "Custom Web Apps & CRM Development",
   },
 ];
 

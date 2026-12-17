@@ -4,7 +4,7 @@ description: "Core Web Vitals (LCP, INP and CLS) remain a Google ranking signal 
 date: 2026-11-04T16:33:00+05:30
 keyword: "core web vitals"
 tags: ["SEO", "Performance", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/core-web-vitals-seo.jpg"
 imageAlt: "Speedometer on a web page representing Core Web Vitals and site speed"
 sources:

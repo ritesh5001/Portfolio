@@ -4,7 +4,7 @@ description: "My React site served crawlers 0 words and 13 broken sitemap URLs. 
 date: 2026-09-30
 keyword: "react seo"
 tags: ["React", "Next.js", "SEO"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 draft: false
 ---
 
@@ -124,4 +124,4 @@ What this doesn't tell you yet is how rankings respond. That takes weeks to show
 - **Check every sitemap URL for a real 200**, loaded cold, not by clicking through the app.
 - **Fix rendering first.** Rewrites, meta components and more keywords can't help a page whose HTML is empty. Next.js static generation, or a prerendering step if you want to stay on Vite, is the fix that actually changes what crawlers receive.
 
-If you have a React app that isn't getting found and want it moved to server-rendered HTML, [I do exactly this kind of migration](/services/mern-nextjs-development).
+If you have a React app that isn't getting found and want it moved to server-rendered HTML, [I do exactly this kind of migration](/services/custom-web-app-development).

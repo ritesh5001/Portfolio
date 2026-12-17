@@ -4,7 +4,7 @@ description: "PostgreSQL has become the default database for new apps, now with 
 date: 2026-11-09T07:41:00+05:30
 keyword: "postgresql pgvector"
 tags: ["PostgreSQL", "AI", "Backend"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/postgresql-everywhere-pgvector.jpg"
 imageAlt: "Glowing database representing PostgreSQL and pgvector"
 sources:
@@ -51,4 +51,4 @@ Starting with pgvector and moving later if needed is usually the right call.
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we design PostgreSQL schemas for marketplaces, SaaS products and AI search, built to scale without a rewrite.
 
-[Talk to me about your app's backend](/services/mern-nextjs-development).
+[Talk to me about your app's backend](/services/custom-web-app-development).

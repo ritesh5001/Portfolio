@@ -4,7 +4,7 @@ description: "AI agents write and run code now. How to sandbox untrusted and AI-
 date: 2026-10-21T20:16:00+05:30
 keyword: "sandboxing ai generated code"
 tags: ["AI", "Security", "DevOps"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/sandboxing-ai-generated-code.jpg"
 imageAlt: "Code terminal in an isolated server box representing sandboxed AI-generated code"
 sources:
@@ -46,4 +46,4 @@ Prompt injection, where instructions are planted in content the model reads, is 
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, AI features that execute code run in isolated, throwaway environments with no access to production secrets, by design.
 
-[Build AI features safely with me](/services/mern-nextjs-development).
+[Build AI features safely with me](/services/custom-web-app-development).

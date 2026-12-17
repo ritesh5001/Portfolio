@@ -4,7 +4,7 @@ description: "Node.js 24 moves to Maintenance LTS on October 20, 2026 and Node 2
 date: 2026-10-18T18:54:00+05:30
 keyword: "node.js 24 end of life"
 tags: ["Node.js", "Backend", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/nodejs-24-leaves-active-lts.jpg"
 imageAlt: "Server at sunset with an upward arrow representing the Node.js 24 LTS transition"
 sources:
@@ -45,4 +45,4 @@ If you're still on **Node 20**, that's the urgent one: it no longer gets securit
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our Node.js and web development company in Lucknow, client backends run on a supported LTS line, with CI testing against the next one, so upgrades are routine maintenance rather than emergencies.
 
-Need help upgrading or maintaining a Node.js app? [Talk to me](/services/mern-nextjs-development).
+Need help upgrading or maintaining a Node.js app? [Talk to me](/services/custom-web-app-development).

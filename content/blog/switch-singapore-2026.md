@@ -4,7 +4,7 @@ description: "SWITCH, the Singapore Week of Innovation and Technology, runs Oct 
 date: 2026-10-24T12:01:00+05:30
 keyword: "switch singapore 2026"
 tags: ["Startups", "Tech Events", "Singapore"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/switch-singapore-2026.jpg"
 imageAlt: "Shining star over a modern city representing SWITCH Singapore innovation week"
 sources:
@@ -43,4 +43,4 @@ That last point is where a lot of founders leak momentum.
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow and Mumbai, we build MVPs, SaaS products and startup websites for founders preparing to raise or expand.
 
-[Build your MVP or startup site with me](/services/mern-nextjs-development).
+[Build your MVP or startup site with me](/services/custom-web-app-development).

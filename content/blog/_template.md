@@ -20,7 +20,7 @@ keyword: "primary keyword phrase"
 tags: ["WooCommerce", "Payments"]
 
 # Optional: which service page to link from the author box. One of:
-#   wordpress-woocommerce-development | shopify-development | mern-nextjs-development
+#   wordpress-woocommerce-development | shopify-development | custom-web-app-development
 service: "wordpress-woocommerce-development"
 
 # true = only visible in `npm run dev`. Set to false (or delete the line) to publish.

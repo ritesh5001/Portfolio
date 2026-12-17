@@ -4,7 +4,7 @@ description: "ASML reported €11.7B Q3 2026 sales and lifted its outlook to €
 date: 2026-10-15T08:46:00+05:30
 keyword: "asml q3 2026 results"
 tags: ["Semiconductors", "AI", "Tech News"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/asml-q3-2026-results.jpg"
 imageAlt: "Factory ring with a wafer representing ASML's chipmaking equipment"
 sources:
@@ -38,4 +38,4 @@ ASML's release didn't headline a Q3 bookings figure, so I'm not quoting one here
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and web development company in Lucknow, we design AI features to get cheaper over time: model calls behind a thin layer, caching, and the right-sized model for each task.
 
-Want an AI-powered website or app built that way? [See how I approach custom software](/services/mern-nextjs-development).
+Want an AI-powered website or app built that way? [See how I approach custom software](/services/custom-web-app-development).

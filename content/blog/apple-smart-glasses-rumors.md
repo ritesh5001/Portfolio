@@ -4,7 +4,7 @@ description: "Bloomberg's Gurman reports Apple's first smart glasses now target 
 date: 2026-11-08T11:03:00+05:30
 keyword: "apple smart glasses"
 tags: ["Apple", "Wearables", "XR"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/apple-smart-glasses-rumors.jpg"
 imageAlt: "Smart glasses with AR overlay representing Apple's rumoured smart glasses"
 sources:

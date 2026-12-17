@@ -4,7 +4,7 @@ description: "The EU delayed its AI Act's high-risk rules to 2027–28, but tran
 date: 2026-11-06T17:03:00+05:30
 keyword: "ai regulation 2026"
 tags: ["AI", "Regulation", "Compliance"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-regulation-eu-us-india.jpg"
 imageAlt: "Scales and policy documents representing AI regulation"
 sources:
@@ -43,4 +43,4 @@ Do these and you're well placed whichever way the rules settle.
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we build AI features with disclosure, human review and data protection designed in from the start.
 
-[Plan a compliant AI feature](/services/mern-nextjs-development).
+[Plan a compliant AI feature](/services/custom-web-app-development).

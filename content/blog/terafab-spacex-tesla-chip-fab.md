@@ -4,7 +4,7 @@ description: "SpaceX and Tesla plan Terafab, a chip fab in Grimes County, Texas,
 date: 2026-10-28T14:17:00+05:30
 keyword: "terafab spacex tesla"
 tags: ["Semiconductors", "AI", "Tesla"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/terafab-spacex-tesla-chip-fab.jpg"
 imageAlt: "Energy-charged factory city representing the Terafab chip fab project"
 sources:
@@ -44,4 +44,4 @@ Hardware investment on this scale keeps pushing the cost of AI down over the lon
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, that's how we build: AI features that get better and cheaper as the hardware market evolves.
 
-[Plan your AI feature](/services/mern-nextjs-development).
+[Plan your AI feature](/services/custom-web-app-development).

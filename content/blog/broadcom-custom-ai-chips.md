@@ -4,7 +4,7 @@ description: "Broadcom's AI chip revenue hit $16.7B last quarter, with FY2027 gu
 date: 2026-10-31T18:44:00+05:30
 keyword: "broadcom custom ai chips"
 tags: ["Semiconductors", "AI", "Broadcom"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/broadcom-custom-ai-chips.jpg"
 imageAlt: "Custom chip among glowing towers representing Broadcom custom AI silicon"
 sources:
@@ -42,4 +42,4 @@ Some secondary coverage quotes different figures, so I've used Broadcom's Septem
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI development company in Lucknow, we design AI features to switch providers easily, so clients benefit as competition drives prices down.
 
-[Plan your AI product](/services/mern-nextjs-development).
+[Plan your AI product](/services/custom-web-app-development).

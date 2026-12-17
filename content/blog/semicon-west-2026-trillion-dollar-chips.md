@@ -4,7 +4,7 @@ description: "SEMICON West 2026 runs Oct 13–15 in San Francisco as the chip in
 date: 2026-10-16T14:54:00+05:30
 keyword: "semicon west 2026"
 tags: ["Semiconductors", "AI", "Tech Events"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/semicon-west-2026-trillion-dollar-chips.jpg"
 imageAlt: "Futuristic chip factory ring representing SEMICON West and the trillion-dollar chip industry"
 sources:

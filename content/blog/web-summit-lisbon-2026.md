@@ -4,7 +4,7 @@ description: "Web Summit runs Nov 9–12 in Lisbon with 70,000+ expected attende
 date: 2026-11-06T08:54:00+05:30
 keyword: "web summit 2026"
 tags: ["Startups", "Tech Events", "AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/web-summit-lisbon-2026.jpg"
 imageAlt: "Conference stage representing Web Summit Lisbon 2026"
 sources:
@@ -44,4 +44,4 @@ Many founders spend heavily on the trip and neglect the website people visit aft
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software and web development company in Lucknow and Mumbai, we build startup websites, landing pages and MVPs that hold up to investor and customer scrutiny.
 
-[Get your startup site ready](/services/mern-nextjs-development).
+[Get your startup site ready](/services/custom-web-app-development).

@@ -19,8 +19,13 @@ export default function CountUp({ value }) {
     )
       return;
     let frame = 0;
-    const total = Number.parseInt(value, 10);
-    const suffix = value.replace(/^\d+/, "");
+    // Accepts grouped figures like "3,226+": count the number, keep the
+    // separators in the animated frames, and leave the suffix as written.
+    const digits = value.match(/^[\d,]+/)?.[0] ?? "";
+    const total = Number.parseInt(digits.replace(/,/g, ""), 10);
+    if (Number.isNaN(total)) return;
+    const grouped = digits.includes(",");
+    const suffix = value.slice(digits.length);
     const text = element.firstChild;
     const observer = new IntersectionObserver(
       (entries) => {
@@ -31,8 +36,9 @@ export default function CountUp({ value }) {
         const update = (now) => {
           const progress = Math.min((now - start) / 700, 1);
           // A text-node update avoids React renders and layout-observer churn.
+          const current = Math.round(total * (1 - Math.pow(1 - progress, 3)));
           text.nodeValue =
-            Math.round(total * (1 - Math.pow(1 - progress, 3))) + suffix;
+            (grouped ? current.toLocaleString("en-US") : current) + suffix;
           if (progress < 1) frame = requestAnimationFrame(update);
           else element.dataset.counted = "true";
         };

@@ -4,7 +4,7 @@ description: "Micron, Kaynes and CG Power now run chip packaging plants in Sanan
 date: 2026-10-24T15:25:00+05:30
 keyword: "sanand semiconductor"
 tags: ["India", "Semiconductors", "Manufacturing"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/india-osat-sanand-chip-cluster.jpg"
 imageAlt: "Engineers on a smart factory floor representing India's Sanand chip packaging cluster"
 sources:

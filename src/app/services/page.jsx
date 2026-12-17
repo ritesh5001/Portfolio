@@ -13,7 +13,7 @@ import {
 
 const title = `Web Development Services in ${LOCALITY} — Ritesh Kumar Giri`;
 const description =
-  "WordPress and WooCommerce, Shopify, and MERN/Next.js development for businesses in Lucknow and across India. Built and maintained by one engineer, directly.";
+  "WordPress and WooCommerce, Shopify, and custom web app and CRM development for businesses in Lucknow and across India. Built and maintained by one engineer, directly.";
 
 export const metadata = buildMetadata({
   title,

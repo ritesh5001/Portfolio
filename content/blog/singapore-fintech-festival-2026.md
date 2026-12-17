@@ -4,7 +4,7 @@ description: "The Singapore FinTech Festival runs Nov 18–20, 2026, with AI in 
 date: 2026-11-08T17:42:00+05:30
 keyword: "singapore fintech festival 2026"
 tags: ["Fintech", "AI", "Tech Events"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/singapore-fintech-festival-2026.jpg"
 imageAlt: "Fintech and AI festival representing the Singapore FinTech Festival"
 sources:
@@ -39,4 +39,4 @@ India runs one of the world's largest real-time payment systems, and Indian fint
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our e-commerce and software development company in Lucknow, we integrate payment gateways, UPI and fraud controls into WooCommerce stores and custom platforms.
 
-[Build a secure checkout with me](/services/mern-nextjs-development).
+[Build a secure checkout with me](/services/custom-web-app-development).

@@ -4,7 +4,7 @@ description: "Two redirects were fighting: one in Vercel's domain settings, one 
 date: 2026-09-30
 keyword: "err_too_many_redirects vercel"
 tags: ["Next.js", "Vercel", "Debugging"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 draft: false
 ---
 
@@ -96,4 +96,4 @@ While you're in the Vercel domain settings, check the **status code** on the ape
 - [ ] Check that canonical tags, `og:url`, sitemap URLs and the `Sitemap:` line in `robots.txt` all use that same host
 - [ ] Set the apex ↔ `www` redirect to a permanent status code
 
-If your Next.js site has this or a related deployment problem and you'd rather hand it off, [that's the kind of work I do](/services/mern-nextjs-development).
+If your Next.js site has this or a related deployment problem and you'd rather hand it off, [that's the kind of work I do](/services/custom-web-app-development).

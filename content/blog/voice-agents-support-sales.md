@@ -4,7 +4,7 @@ description: "Voice AI agents now answer calls, qualify leads and book appointme
 date: 2026-10-27T13:08:00+05:30
 keyword: "voice ai agent"
 tags: ["AI Agents", "Customer Support", "Voice AI"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/voice-agents-support-sales.jpg"
 imageAlt: "Headset with a voice wave representing AI voice agents for support and sales"
 sources:

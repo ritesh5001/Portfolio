@@ -194,6 +194,9 @@ export default function WorkDirectory({ hasShot }) {
                   <div>
                     <h3>{project.name}</h3>
                     <p>{project.domain}</p>
+                    {project.result && (
+                      <p className="directory-result">{project.result}</p>
+                    )}
                   </div>
                   <div className="directory-card-links">
                     {project.caseStudy && (

@@ -4,7 +4,7 @@ description: "Supabase, Appwrite and Convex promise a backend with auth, databas
 date: 2026-10-25T09:57:00+05:30
 keyword: "supabase vs appwrite vs convex"
 tags: ["Backend", "AI", "Web Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ai-native-backends-supabase-appwrite-convex.jpg"
 imageAlt: "Glowing database cylinder representing AI-native backend platforms"
 sources:
@@ -49,4 +49,4 @@ For [MariBiz](/projects/maribiz), a B2B marketplace with RFQs, vendor verificati
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our software development company in Lucknow, we pick the backend per project: a BaaS when speed wins, and a custom Node.js and PostgreSQL backend when the business logic demands it.
 
-[Talk to me about your backend](/services/mern-nextjs-development).
+[Talk to me about your backend](/services/custom-web-app-development).

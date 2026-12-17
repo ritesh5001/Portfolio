@@ -4,7 +4,7 @@ description: "AI browsers and computer-use agents now click through websites for
 date: 2026-10-20T13:44:00+05:30
 keyword: "ai agent browser"
 tags: ["AI Agents", "Web Development", "SEO"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/agent-browsers-computer-use.jpg"
 imageAlt: "Robot hand clicking through browser windows representing AI agent browsers"
 sources:

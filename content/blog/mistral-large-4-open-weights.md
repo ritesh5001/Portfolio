@@ -4,7 +4,7 @@ description: "Mistral Large 4 is a ~1-trillion-parameter model with open weights
 date: 2026-10-17T19:04:00+05:30
 keyword: "mistral large 4"
 tags: ["AI", "Open-Weight Models", "AI Development"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/mistral-large-4-open-weights.jpg"
 imageAlt: "Glowing star over a city representing Mistral Large 4 open-weight AI"
 sources:
@@ -43,4 +43,4 @@ For a startup or small business: almost never at first. Use an API, measure your
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our AI and software development company in Lucknow, we build AI features so the model behind them can change. Start on an affordable API, keep your own evaluation set, and move to an open-weight model like Mistral Large 4 when cost or privacy justifies it.
 
-Planning a custom AI product? [Here's how I build them](/services/mern-nextjs-development).
+Planning a custom AI product? [Here's how I build them](/services/custom-web-app-development).

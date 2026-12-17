@@ -4,7 +4,7 @@ description: "GTA 6 is set for November 19, 2026. What a mega-launch teaches abo
 date: 2026-11-05T22:04:00+05:30
 keyword: "website traffic spike"
 tags: ["Web Development", "Performance", "E-commerce"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/gta-6-november-2026.jpg"
 imageAlt: "Open-world game launch representing website traffic spikes on launch day"
 sources:

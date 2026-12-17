@@ -4,7 +4,7 @@ description: "Reports say Apple has a preliminary deal for Intel to make some ch
 date: 2026-10-17T07:58:00+05:30
 keyword: "intel foundry apple"
 tags: ["Semiconductors", "Intel", "Apple"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/intel-foundry-comeback.jpg"
 imageAlt: "Smart chip factory representing Intel Foundry's comeback"
 sources:
@@ -36,4 +36,4 @@ You don't need to care which factory made your laptop's chip. You should care th
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our web and software development company in Lucknow, we build AI features to take advantage of falling costs: cheap models for routine tasks, premium models only where they earn their price.
 
-[See how I build AI-powered web apps](/services/mern-nextjs-development).
+[See how I build AI-powered web apps](/services/custom-web-app-development).

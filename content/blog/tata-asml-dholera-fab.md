@@ -4,7 +4,7 @@ description: "Tata Electronics and ASML signed a partnership in May 2026 for Ind
 date: 2026-11-02T19:23:00+05:30
 keyword: "tata asml dholera fab"
 tags: ["India", "Semiconductors", "Manufacturing"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/tata-asml-dholera-fab.jpg"
 imageAlt: "Semiconductor fab with the Indian flag representing the Tata Dholera fab"
 sources:
@@ -38,4 +38,4 @@ Every fab and industrial cluster creates demand for software: manufacturing exec
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our web and software development company in Lucknow, we build B2B websites, RFQ platforms and dashboards for manufacturers and industrial suppliers. [MariBiz](/projects/maribiz), a procurement marketplace, is one example.
 
-[Talk to me about software for your manufacturing business](/services/mern-nextjs-development).
+[Talk to me about software for your manufacturing business](/services/custom-web-app-development).

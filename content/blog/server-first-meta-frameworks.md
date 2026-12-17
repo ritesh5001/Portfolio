@@ -4,7 +4,7 @@ description: "Next.js, Nuxt, SvelteKit and React Router now render on the server
 date: 2026-10-24T07:47:00+05:30
 keyword: "server side rendering framework"
 tags: ["Next.js", "Web Development", "SEO"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/server-first-meta-frameworks.jpg"
 imageAlt: "Cloud blocks and app wireframes representing server-first web frameworks"
 sources:
@@ -44,4 +44,4 @@ Logged-in dashboards and internal tools that don't need SEO can work perfectly w
 
 At [NextGen Fusion](https://www.nextgenfusion.in), our Next.js development company in Lucknow and Mumbai, Next.js is our default for marketing sites, e-commerce frontends and SaaS products, because the client gets a fast site that ranks.
 
-[Build a fast, SEO-friendly site with me](/services/mern-nextjs-development).
+[Build a fast, SEO-friendly site with me](/services/custom-web-app-development).

@@ -114,7 +114,7 @@ export const experienceData = [
     role: "Full Stack Developer",
     duration: "Jan 2025 - Present",
     highlights: [
-      "Delivered 65+ live client websites and web applications (React, Next.js, Node.js, WordPress) on time, with 5-star rated delivery.",
+      "Delivered 70+ live client websites and web applications (React, Next.js, Node.js, WordPress) on time, with 5-star rated delivery.",
       "Automated CI/CD with GitHub Actions, Vercel and AWS; shipped Docker and Kubernetes deployments with zero downtime.",
       "Owned end-to-end delivery: system design, API engineering, database architecture, UI/UX implementation and cloud setup.",
     ],
@@ -148,10 +148,11 @@ export const projects = [
     id: 1,
     name: "MariBiz - Global Marine Services & RFQ Marketplace",
     description:
-      "Architected a B2B maritime SaaS with RFQ management, multi-vendor workflows and approval pipelines, RBAC for 3 user roles, real-time Socket.IO messaging and an analytics dashboard.",
+      "Architected a B2B maritime SaaS with RFQ management, multi-vendor workflows and approval pipelines, RBAC for 3 user roles, real-time messaging and an analytics dashboard.",
     liveUrl: "https://maribiz.ai",
     repoUrl: "https://github.com/ritesh5001",
     caseStudy: "maribiz",
+    highlight: "3,226+ vendors onboarded",
     image: "/assets/projects/personal/maribiz.webp",
     imageAlt:
       "MariBiz marketplace homepage showing the quick RFQ form and vendor counts",
@@ -173,6 +174,7 @@ export const projects = [
     liveUrl: "https://tatvivahtrends.com",
     repoUrl: "https://github.com/ritesh5001",
     caseStudy: "tatvivahtrends",
+    highlight: "3,000+ products listed",
     image: "/assets/projects/personal/tatvivah.webp",
     imageAlt: "Tat Vivah storefront showing the ethnic wedding wear catalogue",
     bgImage: "/assets/backgrounds/curtains.webp",
@@ -243,6 +245,9 @@ export const clientProjects = [
       "Razorpay Payment Gateway Integration",
       "Wedding Fashion E-Commerce",
     ],
+    results: [
+      { value: "3,000+", label: "Products listed across the marketplace" },
+    ],
     tech: [
       "Next.js",
       "TypeScript",
@@ -276,6 +281,10 @@ export const clientProjects = [
       "Real-Time Communication Features",
       "Port & Service Discovery Platform",
       "Maritime Industry Solutions",
+    ],
+    results: [
+      { value: "3,226+", label: "Vendors onboarded on the marketplace" },
+      { value: "121", label: "Marine service categories live" },
     ],
     tech: [
       "Next.js",
@@ -382,6 +391,7 @@ export const clientProjects = [
       "Advanced Product Filtering",
       "Customer Support Integration",
     ],
+    results: [{ value: "40+", label: "Solar products listed for sale" }],
     tech: ["WooCommerce", "WordPress", "PHP", "JavaScript", "CSS3"],
     ogImage: "/assets/projects/saurally/og.jpg",
     images: ["/assets/projects/saurally/1.webp"],
@@ -496,6 +506,10 @@ export const clientProjects = [
       "Multi-Category Agricultural Products Management",
       "WhatsApp Integration & Support System",
       "Farmer Community & Testimonial Platform",
+    ],
+    results: [
+      { value: "1.2 lakh+", label: "Farmers served by the platform" },
+      { value: "100+", label: "Products in the catalogue" },
     ],
     tech: ["WooCommerce", "WordPress", "PHP", "JavaScript", "CSS3"],
     ogImage: "/assets/projects/krushidoctor/og.jpg",

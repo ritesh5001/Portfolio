@@ -4,7 +4,7 @@ description: "Apple released iOS 27 with Siri AI on Sept 14; more languages roll
 date: 2026-10-19T19:18:00+05:30
 keyword: "ios 27.1 siri"
 tags: ["Apple", "AI", "Mobile"]
-service: "mern-nextjs-development"
+service: "custom-web-app-development"
 image: "/blog-images/ios-27-1-siri-ai.jpg"
 imageAlt: "Smartphone with a glowing voice wave representing Siri AI in iOS 27"
 sources:
